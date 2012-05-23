@@ -6,11 +6,13 @@ Currently, Scalatron support for Java bots extends only to manually compiled bot
 
 * create a Java file containing code based on the following template:
 
+```
     public class ControlFunction { 
         final public String respond(String input) { 
             return "Status(text=Written in Java)"; 
         } 
     }
+```
 
 * compile this file into a `.jar` file with the name `ScalatronBot.jar`
 * create a sub-directory under `Scalatron/bots/` with a name like `MyJavaBot`
