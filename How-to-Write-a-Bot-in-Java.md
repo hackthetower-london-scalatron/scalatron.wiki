@@ -1,4 +1,4 @@
-As of version 1.1.0.2, Scalatron provides limited support for bots written in Java. You cannot write them in the browser-based Scalatron IDE, but you can upload bots you compiled locally and you can use git or the command line interface to push Java sources to the server and compile them there. 
+As of version 1.1.0.1, Scalatron provides limited support for bots written in Java. You cannot write them in the browser-based Scalatron IDE, but you can upload bots you compiled locally and you can use git or the command line interface to push Java sources to the server and compile them there. 
 
 To create a Scalatron bot in Java, follow the steps outlined below.
 
